@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or derived summary data, please cite it as below."
+title: "Multi-Ancestry Drug-Target Mendelian Randomisation and 83-Subpopulation GenomeIndia Translational Audit of LPA and PCSK9 Inhibition"
+type: software
+authors:
+  - family-names: "Mondal"
+    given-names: "S."
+    affiliation: "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India"
+  - family-names: "Dutta"
+    given-names: "Atanu Kumar"
+    email: "atanu.biochem@aiimskalyani.edu.in"
+    affiliation: "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India"
+    orcid: "https://orcid.org/0000-0002-8413-3454"
+license: MIT
+keywords:
+  - Mendelian Randomisation
+  - Drug-Target MR
+  - LPA
+  - PCSK9
+  - Colocalisation
+  - GenomeIndia
+  - South Asian
+  - Wahlund effect
+repository-code: "https://github.com/<USERNAME>/<REPO_NAME>"

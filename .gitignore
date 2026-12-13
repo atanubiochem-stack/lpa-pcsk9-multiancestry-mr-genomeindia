@@ -1,0 +1,28 @@
+# Secrets & local environment
+.env
+Synapse token.txt
+*.token
+.synapseConfig
+.licenses/
+
+# Large third-party raw archives (>100 MB)
+9768GI_SummaryStats/
+MAF_83populations/
+data/ld_ref/
+data/raw/
+data/pan_ukbb/raw_cis/
+data/pan_ukbb/phenotype_manifest.tsv.bgz
+data/pan_ukbb/hg19ToHg38.over.chain.gz
+data/gnomad/raw/
+data/genomeindia/raw/
+*.tar
+*.tgz
+
+# OS & tool caches
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db

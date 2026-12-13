@@ -1,0 +1,28 @@
+{
+  "title": "Multi-Ancestry Drug-Target Mendelian Randomisation and 83-Subpopulation GenomeIndia Translational Audit of LPA and PCSK9 Inhibition",
+  "upload_type": "software",
+  "description": "Reproducible R and Python pipeline, preprocessed GRCh38 cis-window summary statistics, and output tables/figures for European (Arm 1A) and South Asian (Arm 1B) LPA and PCSK9 drug-target Mendelian randomisation, Bayesian colocalisation, and GenomeIndia (N = 9,768 WGS; 83 subpopulations) translational targetability & Wahlund pLoF homozygosity audit (Arms 2A & 2B).",
+  "creators": [
+    {
+      "name": "Mondal, S.",
+      "affiliation": "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India"
+    },
+    {
+      "name": "Dutta, Atanu Kumar",
+      "affiliation": "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India",
+      "orcid": "0000-0002-8413-3454"
+    }
+  ],
+  "keywords": [
+    "Mendelian Randomisation",
+    "Drug-target MR",
+    "Lipoprotein(a)",
+    "PCSK9",
+    "Colocalisation",
+    "GenomeIndia",
+    "South Asian genetics",
+    "Wahlund effect"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
