@@ -1,7 +1,7 @@
 # Multi-Ancestry Drug-Target Mendelian Randomisation of *LPA* and *PCSK9* Inhibition and Population-Stratified Genomic Transferability Across 9,768 Indian Genomes
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25157960-blue)](https://doi.org/10.5281/zenodo.25157960)
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25157959-blue)](https://doi.org/10.5281/zenodo.25157959)
 
 Reproducible R and Python pipeline (**v2.0.0 — updated 2027-01-01 post-Deep Review**) accompanying the manuscript (*European Journal of Preventive Cardiology*, EJPC):
 

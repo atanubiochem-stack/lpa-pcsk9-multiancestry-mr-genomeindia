@@ -3,7 +3,7 @@ message: "If you use this code or derived summary data, please cite it as below.
 title: "Multi-Ancestry Drug-Target Mendelian Randomisation of LPA and PCSK9 Inhibition and Population-Stratified Genomic Transferability Across 9,768 Indian Genomes"
 version: "2.0.0"
 date-released: "2027-01-01"
-doi: "10.5281/zenodo.25157960"
+doi: "10.5281/zenodo.25157959"
 type: software
 authors:
   - family-names: "Mondal"
