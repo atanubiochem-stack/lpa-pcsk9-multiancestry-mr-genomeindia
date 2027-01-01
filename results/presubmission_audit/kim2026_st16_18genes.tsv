@@ -1,0 +1,18 @@
+Symbol	ENSG	ENST	Number of heterozygous carriers	Number of homozygous carriers	Number of compound heterozygous carriers	In G&H	In gnomAD v4	In DeCODE	In BiB	In PROMIS	In RGC-ME	In UKB
+LPA	ENSG00000198670	ENST00000316300	940	11	2	True	True	True	False	True	True	True
+HSD17B13	ENSG00000170509	ENST00000328546	103	3	0	True	True	False	True	False	True	True
+MTHFR	ENSG00000177000	ENST00000376590	18	1	0	True	False	False	False	False	False	False
+FUT2	ENSG00000176920	ENST00000425340	10	1	0	True	True	False	False	False	True	True
+PCSK9	ENSG00000169174	ENST00000302118	71	0	0	False	True	False	False	False	True	True
+IL6R	ENSG00000160712	ENST00000368485	14	0	0	False	False	False	False	False	False	False
+CUBN	ENSG00000107611	ENST00000377833	218	0	0	False	True	False	False	True	True	True
+SLC5A2	ENSG00000140675	ENST00000330498	47	0	0	False	True	False	False	False	False	False
+TYK2	ENSG00000105397	ENST00000525621	48	0	0	False	False	False	False	False	False	False
+GIPR	ENSG00000010310	ENST00000590918	131	0	0	False	True	False	True	False	False	False
+UGT1A1	ENSG00000241635	ENST00000305208	65	0	0	False	False	False	False	False	False	False
+PNPLA3	ENSG00000100344	ENST00000216180	41	0	0	False	True	False	False	False	True	False
+TMPRSS6	ENSG00000187045	ENST00000676104	20	0	0	False	True	False	False	True	False	False
+TCN2	ENSG00000185339	ENST00000215838	35	0	0	False	False	False	False	False	False	False
+GLP1R	ENSG00000112164	ENST00000373256	9	0	0	False	True	False	False	False	False	False
+HFE	ENSG00000010704	ENST00000357618	6	0	0	False	False	False	False	False	False	False
+JAK2	ENSG00000096968	ENST00000381652	11	0	0	False	False	False	False	False	False	False

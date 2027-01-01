@@ -1,0 +1,44 @@
+# Secrets & local credentials
+.env
+Synapse token.txt
+*.token
+.synapseConfig
+
+# Large third-party raw archives (>100 MB) & local reference panels
+9768GI_SummaryStats/
+MAF_83populations/
+data/ld_ref/
+data/raw/
+data/pan_ukbb/
+data/study2/raw/
+data/study2/gnomad/raw/
+data/study2/genomeindia/raw/
+data/study3/raw/
+data/study3/gnomad/raw/
+data/study3/genomeindia/raw/
+data/presubmission_gwas/raw/
+data/presubmission_gwas/gnomad_LPA_all.json
+*.tar
+*.tgz
+*.part
+
+# Restricted-redistribution third-party summary stats / supplements
+# (download locally from consortium portals after accepting terms)
+data/ext_t2dggi/
+data/ext_kim2026/
+data/ext_mondal2026/
+Mahajan*.zip
+Suzuki*.zip
+*T2DGGI*.sumstat*
+*DIAMANTE*.sumstat*
+MOESM4_ESM.xlsx
+media-1.xlsx
+
+# OS & build caches
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+pandas==3.0.6
+numpy==2.4.6
+scipy>=1.14.0
+statsmodels>=0.14.0
+matplotlib==3.11.2
+pillow>=10.0.0
+pyliftover==0.4.1
+requests==2.34.2
+openpyxl>=3.1.0
+pyarrow>=17.0.0
+synapseclient==4.15.0

@@ -1,0 +1,117 @@
+[
+  {
+    "strand": 1,
+    "seq_region_name": "6",
+    "start": 160590942,
+    "id": "6_160590942_A/G",
+    "end": 160590942,
+    "most_severe_consequence": "splice_donor_variant",
+    "transcript_consequences": [
+      {
+        "lof_info": "INTRON_SIZE:1231",
+        "loeuf": 1.1308,
+        "ptriplo": 0.120390560367838,
+        "strand": -1,
+        "lof": "HC",
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "conservation": 0.334,
+        "gene_symbol_source": "HGNC",
+        "gene_id": "ENSG00000198670",
+        "transcript_id": "ENST00000316300",
+        "biotype": "protein_coding",
+        "hgnc_id": "HGNC:6667",
+        "gene_symbol": "LPA",
+        "impact": "HIGH",
+        "phaplo": 0.14950555730429,
+        "variant_allele": "G"
+      },
+      {
+        "gene_id": "ENSG00000198670",
+        "hgnc_id": "HGNC:6667",
+        "transcript_id": "ENST00000870146",
+        "biotype": "protein_coding",
+        "gene_symbol_source": "HGNC",
+        "phaplo": 0.14950555730429,
+        "variant_allele": "G",
+        "gene_symbol": "LPA",
+        "impact": "HIGH",
+        "strand": -1,
+        "ptriplo": 0.120390560367838,
+        "lof_info": "INTRON_SIZE:1231",
+        "loeuf": 1.1308,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "conservation": 0.334,
+        "lof": "HC"
+      },
+      {
+        "impact": "MODIFIER",
+        "gene_symbol": "LPA",
+        "conservation": 0.334,
+        "variant_allele": "G",
+        "phaplo": 0.14950555730429,
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "loeuf": 1.1308,
+        "gene_symbol_source": "HGNC",
+        "hgnc_id": "HGNC:6667",
+        "transcript_id": "ENST00000870147",
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "gene_id": "ENSG00000198670",
+        "strand": -1
+      },
+      {
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "conservation": 0.334,
+        "lof": "HC",
+        "strand": -1,
+        "ptriplo": 0.120390560367838,
+        "lof_info": "INTRON_SIZE:1231",
+        "loeuf": 1.1308,
+        "phaplo": 0.14950555730429,
+        "variant_allele": "G",
+        "gene_symbol": "LPA",
+        "impact": "HIGH",
+        "gene_id": "ENSG00000198670",
+        "transcript_id": "ENST00001138145",
+        "biotype": "protein_coding",
+        "hgnc_id": "HGNC:6667",
+        "gene_symbol_source": "HGNC"
+      }
+    ],
+    "assembly_name": "GRCh38",
+    "colocated_variants": [
+      {
+        "allele_string": "A/G/T",
+        "end": 160590942,
+        "frequencies": {
+          "G": {
+            "gnomade_eas": 0,
+            "gnomade_mid": 0,
+            "gnomade_afr": 0,
+            "gnomade_asj": 0,
+            "gnomade_fin": 0,
+            "gnomade": 6.842e-07,
+            "gnomade_remaining": 0,
+            "gnomade_nfe": 0,
+            "gnomade_sas": 1.159e-05,
+            "gnomade_amr": 0
+          }
+        },
+        "id": "rs778727661",
+        "seq_region_name": "6",
+        "start": 160590942,
+        "strand": 1
+      }
+    ],
+    "allele_string": "A/G",
+    "input": "6 160590942 160590942 A/G 1"
+  }
+]

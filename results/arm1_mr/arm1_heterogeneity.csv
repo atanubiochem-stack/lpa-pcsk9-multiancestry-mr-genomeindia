@@ -1,0 +1,17 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+LPA,GCST90132314,Coronary Artery Disease,Plasma Lipoprotein(a) lowering,MR Egger,4.16141678414129,2,0.124841743965674
+LPA,GCST90132314,Coronary Artery Disease,Plasma Lipoprotein(a) lowering,Inverse variance weighted,5.33817914064777,3,0.148644101046685
+LPA,GCST90104540,Ischaemic Stroke,Plasma Lipoprotein(a) lowering,MR Egger,0.356414916635452,2,0.836768810830875
+LPA,GCST90104540,Ischaemic Stroke,Plasma Lipoprotein(a) lowering,Inverse variance weighted,1.65400669786685,3,0.647207089850938
+LPA,finngen_R10_T2D,Type 2 Diabetes (Safety),Plasma Lipoprotein(a) lowering,MR Egger,3.68351679540557,2,0.158538407294604
+LPA,finngen_R10_T2D,Type 2 Diabetes (Safety),Plasma Lipoprotein(a) lowering,Inverse variance weighted,3.91115969430969,3,0.271218456869018
+LPA,GCST90239658,LDL Cholesterol (Positive Control),Plasma Lipoprotein(a) lowering,MR Egger,4.75235333633218,2,0.0929051063884869
+LPA,GCST90239658,LDL Cholesterol (Positive Control),Plasma Lipoprotein(a) lowering,Inverse variance weighted,47.6561663582145,3,2.52021002174831e-10
+PCSK9,GCST90132314,Coronary Artery Disease,Plasma PCSK9 lowering,MR Egger,4.92795102879849,1,0.0264256326968892
+PCSK9,GCST90132314,Coronary Artery Disease,Plasma PCSK9 lowering,Inverse variance weighted,6.32056406680477,2,0.0424137772915791
+PCSK9,GCST90104540,Ischaemic Stroke,Plasma PCSK9 lowering,MR Egger,0.589882218028415,1,0.442464667888165
+PCSK9,GCST90104540,Ischaemic Stroke,Plasma PCSK9 lowering,Inverse variance weighted,2.18927855757709,2,0.334660304248636
+PCSK9,finngen_R10_T2D,Type 2 Diabetes (Safety),Plasma PCSK9 lowering,MR Egger,0.903141266461486,1,0.341940816288237
+PCSK9,finngen_R10_T2D,Type 2 Diabetes (Safety),Plasma PCSK9 lowering,Inverse variance weighted,4.88941515151123,2,0.0867514994346198
+PCSK9,GCST90239658,LDL Cholesterol (Positive Control),Plasma PCSK9 lowering,MR Egger,3.46583995295732,1,0.0626486816665227
+PCSK9,GCST90239658,LDL Cholesterol (Positive Control),Plasma PCSK9 lowering,Inverse variance weighted,5.2927851653543,2,0.0709065417319482

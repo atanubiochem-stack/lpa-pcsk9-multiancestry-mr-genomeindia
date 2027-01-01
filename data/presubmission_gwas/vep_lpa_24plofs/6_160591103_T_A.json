@@ -1,0 +1,149 @@
+[
+  {
+    "id": "6_160591103_T/A",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "phaplo": 0.14950555730429,
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "impact": "HIGH",
+        "transcript_id": "ENST00000316300",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA",
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "INTRON_SIZE:2856",
+        "conservation": 1.68,
+        "loeuf": 1.1308,
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "gene_id": "ENSG00000198670",
+        "strand": -1,
+        "lof": "HC"
+      },
+      {
+        "transcript_id": "ENST00000870146",
+        "impact": "HIGH",
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "phaplo": 0.14950555730429,
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "loeuf": 1.1308,
+        "conservation": 1.68,
+        "lof_info": "INTRON_SIZE:2856",
+        "hgnc_id": "HGNC:6667",
+        "lof": "HC",
+        "strand": -1,
+        "gene_id": "ENSG00000198670",
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ]
+      },
+      {
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC",
+        "strand": -1,
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "gene_id": "ENSG00000198670",
+        "variant_allele": "A",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "loeuf": 1.1308,
+        "transcript_id": "ENST00000870147",
+        "impact": "MODIFIER",
+        "hgnc_id": "HGNC:6667",
+        "phaplo": 0.14950555730429,
+        "conservation": 1.68
+      },
+      {
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "INTRON_SIZE:2856",
+        "conservation": 1.68,
+        "loeuf": 1.1308,
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "gene_id": "ENSG00000198670",
+        "strand": -1,
+        "lof": "HC",
+        "phaplo": 0.14950555730429,
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "impact": "HIGH",
+        "transcript_id": "ENST00001138145",
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA"
+      }
+    ],
+    "allele_string": "T/A",
+    "end": 160591103,
+    "most_severe_consequence": "splice_acceptor_variant",
+    "start": 160591103,
+    "assembly_name": "GRCh38",
+    "seq_region_name": "6",
+    "colocated_variants": [
+      {
+        "start": 160591103,
+        "strand": 1,
+        "id": "COSV60313175",
+        "allele_string": "COSMIC_MUTATION",
+        "seq_region_name": "6",
+        "phenotype_or_disease": 1,
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM3023844"
+          ]
+        },
+        "somatic": 1,
+        "end": 160591103
+      },
+      {
+        "strand": 1,
+        "start": 160591103,
+        "id": "rs546832646",
+        "allele_string": "T/A/G",
+        "seq_region_name": "6",
+        "frequencies": {
+          "A": {
+            "amr": 0,
+            "afr": 0,
+            "eur": 0,
+            "gnomadg_sas": 0.0002071,
+            "gnomadg_afr": 0,
+            "eas": 0,
+            "gnomadg": 6.566e-06,
+            "gnomade_amr": 0,
+            "gnomadg_eas": 0,
+            "gnomade": 6.844e-07,
+            "gnomadg_mid": 0,
+            "gnomade_afr": 0,
+            "gnomade_fin": 0,
+            "sas": 0.001,
+            "gnomadg_amr": 0,
+            "gnomade_eas": 2.524e-05,
+            "gnomade_nfe": 0,
+            "gnomade_mid": 0,
+            "gnomade_asj": 0,
+            "gnomadg_fin": 0,
+            "gnomadg_nfe": 0,
+            "gnomadg_remaining": 0,
+            "gnomadg_asj": 0,
+            "af": 0.0002,
+            "gnomade_sas": 0,
+            "gnomade_remaining": 0,
+            "gnomadg_ami": 0
+          }
+        },
+        "end": 160591103
+      }
+    ],
+    "input": "6 160591103 160591103 T/A 1"
+  }
+]

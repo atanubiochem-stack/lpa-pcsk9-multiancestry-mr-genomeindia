@@ -1,0 +1,9 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+LPA,PanUKBB_CSA_411.4,Coronary Artery Disease,Plasma Lipoprotein(a) lowering,MR Egger,2.89981260307975,3,0.407331431714567
+LPA,PanUKBB_CSA_411.4,Coronary Artery Disease,Plasma Lipoprotein(a) lowering,Inverse variance weighted,3.30516734978844,4,0.508113953719358
+LPA,PanUKBB_CSA_I63,Ischaemic Stroke,Plasma Lipoprotein(a) lowering,MR Egger,3.29537380248783,3,0.348287044482197
+LPA,PanUKBB_CSA_I63,Ischaemic Stroke,Plasma Lipoprotein(a) lowering,Inverse variance weighted,3.48955212665037,4,0.479468743910769
+LPA,PanUKBB_CSA_250.2,Type 2 Diabetes (Safety),Plasma Lipoprotein(a) lowering,MR Egger,6.54049993570188,3,0.0880788977596757
+LPA,PanUKBB_CSA_250.2,Type 2 Diabetes (Safety),Plasma Lipoprotein(a) lowering,Inverse variance weighted,6.8975987378886,4,0.141399634003266
+LPA,PanUKBB_CSA_30780,LDL Cholesterol (Positive Control),Plasma Lipoprotein(a) lowering,MR Egger,0.344927646431967,3,0.951368704331402
+LPA,PanUKBB_CSA_30780,LDL Cholesterol (Positive Control),Plasma Lipoprotein(a) lowering,Inverse variance weighted,0.404587677109847,4,0.982099576257222

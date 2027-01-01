@@ -1,0 +1,144 @@
+[
+  {
+    "seq_region_name": "6",
+    "assembly_name": "GRCh38",
+    "input": "6 160594033 160594034 GT/G 1",
+    "colocated_variants": [
+      {
+        "id": "COSV60311212",
+        "allele_string": "COSMIC_MUTATION",
+        "seq_region_name": "6",
+        "start": 160594034,
+        "strand": 1,
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM6172985"
+          ]
+        },
+        "somatic": 1,
+        "end": 160594034,
+        "phenotype_or_disease": 1
+      }
+    ],
+    "end": 160594034,
+    "allele_string": "T/-",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "gene_id": "ENSG00000198670",
+        "strand": -1,
+        "lof": "HC",
+        "cds_start": 3553,
+        "lof_info": "PERCENTILE:0.580271108933529,GERP_DIST:-1339.28664800299,BP_DIST:2553,DIST_FROM_LAST_EXON:2392,50_BP_RULE:PASS,ANN_ORF:674.009,MAX_ORF:674.009",
+        "hgnc_id": "HGNC:6667",
+        "conservation": -0.979,
+        "protein_start": 1185,
+        "cdna_end": 3614,
+        "loeuf": 1.1308,
+        "cds_end": 3553,
+        "variant_allele": "-",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA",
+        "cdna_start": 3614,
+        "codons": "Aca/ca",
+        "phaplo": 0.14950555730429,
+        "protein_end": 1185,
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "amino_acids": "T/X",
+        "impact": "HIGH",
+        "transcript_id": "ENST00000316300"
+      },
+      {
+        "transcript_id": "ENST00000870146",
+        "amino_acids": "T/X",
+        "impact": "HIGH",
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "protein_end": 1184,
+        "phaplo": 0.14950555730429,
+        "cdna_start": 3612,
+        "codons": "Aca/ca",
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "-",
+        "cds_end": 3550,
+        "loeuf": 1.1308,
+        "cdna_end": 3612,
+        "protein_start": 1184,
+        "conservation": -0.979,
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "PERCENTILE:0.580065359477124,GERP_DIST:-1339.28664800299,BP_DIST:2553,DIST_FROM_LAST_EXON:2392,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "cds_start": 3550,
+        "lof": "HC",
+        "strand": -1,
+        "gene_id": "ENSG00000198670",
+        "consequence_terms": [
+          "frameshift_variant"
+        ]
+      },
+      {
+        "cdna_end": 3615,
+        "loeuf": 1.1308,
+        "conservation": -0.979,
+        "protein_start": 1185,
+        "cds_start": 3553,
+        "lof_info": "PERCENTILE:0.612058570198105,GERP_DIST:-1339.28664800299,BP_DIST:2237,DIST_FROM_LAST_EXON:2076,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "hgnc_id": "HGNC:6667",
+        "strand": -1,
+        "lof": "HC",
+        "gene_id": "ENSG00000198670",
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "amino_acids": "T/X",
+        "impact": "HIGH",
+        "transcript_id": "ENST00000870147",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "phaplo": 0.14950555730429,
+        "protein_end": 1185,
+        "codons": "Aca/ca",
+        "cdna_start": 3615,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA",
+        "variant_allele": "-",
+        "cds_end": 3553
+      },
+      {
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "PERCENTILE:0.580271108933529,GERP_DIST:-1339.28664800299,BP_DIST:2553,DIST_FROM_LAST_EXON:2392,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "cds_start": 3553,
+        "protein_start": 1185,
+        "conservation": -0.979,
+        "loeuf": 1.1308,
+        "cdna_end": 3615,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "gene_id": "ENSG00000198670",
+        "lof": "HC",
+        "strand": -1,
+        "protein_end": 1185,
+        "phaplo": 0.14950555730429,
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001138145",
+        "amino_acids": "T/X",
+        "impact": "HIGH",
+        "cds_end": 3553,
+        "variant_allele": "-",
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC",
+        "codons": "Aca/ca",
+        "cdna_start": 3615
+      }
+    ],
+    "id": "6_160594034_T/-",
+    "start": 160594034,
+    "most_severe_consequence": "frameshift_variant"
+  }
+]

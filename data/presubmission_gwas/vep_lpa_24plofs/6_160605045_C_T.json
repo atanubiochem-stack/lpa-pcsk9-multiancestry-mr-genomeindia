@@ -1,0 +1,151 @@
+[
+  {
+    "input": "6 160605045 160605045 C/T 1",
+    "transcript_consequences": [
+      {
+        "gene_id": "ENSG00000198670",
+        "loeuf": 1.1308,
+        "ptriplo": 0.120390560367838,
+        "lof_info": "INTRON_SIZE:3947",
+        "lof": "HC",
+        "gene_symbol": "LPA",
+        "transcript_id": "ENST00000316300",
+        "hgnc_id": "HGNC:6667",
+        "strand": -1,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "T",
+        "conservation": 0.753,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "impact": "HIGH",
+        "biotype": "protein_coding",
+        "phaplo": 0.14950555730429
+      },
+      {
+        "conservation": 0.753,
+        "variant_allele": "T",
+        "impact": "HIGH",
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "phaplo": 0.14950555730429,
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "lof_info": "INTRON_SIZE:3947",
+        "gene_id": "ENSG00000198670",
+        "loeuf": 1.1308,
+        "transcript_id": "ENST00000870146",
+        "hgnc_id": "HGNC:6667",
+        "strand": -1,
+        "lof": "HC",
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670",
+        "lof_info": "INTRON_SIZE:3947",
+        "ptriplo": 0.120390560367838,
+        "gene_symbol": "LPA",
+        "lof": "HC",
+        "transcript_id": "ENST00000870147",
+        "strand": -1,
+        "hgnc_id": "HGNC:6667",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "T",
+        "conservation": 0.753,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "impact": "HIGH",
+        "biotype": "protein_coding",
+        "phaplo": 0.14950555730429
+      },
+      {
+        "biotype": "protein_coding",
+        "phaplo": 0.14950555730429,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "impact": "HIGH",
+        "variant_allele": "T",
+        "conservation": 0.753,
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA",
+        "lof": "HC",
+        "transcript_id": "ENST00001138145",
+        "strand": -1,
+        "hgnc_id": "HGNC:6667",
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670",
+        "lof_info": "INTRON_SIZE:3947",
+        "ptriplo": 0.120390560367838
+      }
+    ],
+    "assembly_name": "GRCh38",
+    "allele_string": "C/T",
+    "most_severe_consequence": "splice_donor_variant",
+    "id": "6_160605045_C/T",
+    "strand": 1,
+    "seq_region_name": "6",
+    "end": 160605045,
+    "start": 160605045,
+    "colocated_variants": [
+      {
+        "id": "COSV60299917",
+        "strand": 1,
+        "allele_string": "COSMIC_MUTATION",
+        "phenotype_or_disease": 1,
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM245466"
+          ]
+        },
+        "somatic": 1,
+        "start": 160605045,
+        "end": 160605045,
+        "seq_region_name": "6"
+      },
+      {
+        "allele_string": "C/A/T",
+        "id": "rs201480327",
+        "strand": 1,
+        "frequencies": {
+          "T": {
+            "gnomade": 4.311e-05,
+            "gnomade_asj": 3.828e-05,
+            "af": 0.0004,
+            "gnomadg_afr": 0.0002648,
+            "afr": 0.0008,
+            "eas": 0,
+            "gnomade_remaining": 1.657e-05,
+            "gnomade_eas": 5.038e-05,
+            "gnomadg_nfe": 1.47e-05,
+            "gnomadg": 9.85e-05,
+            "amr": 0,
+            "gnomade_fin": 3.75e-05,
+            "gnomadg_mid": 0,
+            "gnomadg_ami": 0,
+            "gnomadg_sas": 0.0004141,
+            "gnomadg_remaining": 0,
+            "gnomadg_fin": 0,
+            "gnomadg_eas": 0,
+            "gnomadg_amr": 6.537e-05,
+            "gnomade_amr": 0,
+            "gnomade_sas": 8.117e-05,
+            "sas": 0,
+            "eur": 0.001,
+            "gnomade_afr": 0.0004184,
+            "gnomade_nfe": 3.148e-05,
+            "gnomade_mid": 0.0001768,
+            "gnomadg_asj": 0
+          }
+        },
+        "seq_region_name": "6",
+        "end": 160605045,
+        "start": 160605045
+      }
+    ]
+  }
+]

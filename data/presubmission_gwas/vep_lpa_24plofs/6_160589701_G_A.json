@@ -1,0 +1,158 @@
+[
+  {
+    "colocated_variants": [
+      {
+        "seq_region_name": "6",
+        "start": 160589701,
+        "end": 160589701,
+        "allele_string": "G/A",
+        "strand": 1,
+        "frequencies": {
+          "A": {
+            "gnomadg_ami": 0,
+            "gnomade_amr": 0,
+            "gnomade_afr": 0,
+            "af": 0.0002,
+            "gnomade_eas": 0,
+            "eur": 0,
+            "amr": 0,
+            "eas": 0,
+            "gnomadg_eas": 0,
+            "gnomadg_sas": 0.0002075,
+            "gnomadg_asj": 0,
+            "gnomadg_mid": 0,
+            "gnomadg_afr": 0,
+            "gnomade_nfe": 0,
+            "gnomade_sas": 3.478e-05,
+            "gnomadg_fin": 0,
+            "gnomade": 2.737e-06,
+            "afr": 0,
+            "sas": 0.001,
+            "gnomade_remaining": 1.656e-05,
+            "gnomade_fin": 0,
+            "gnomadg": 6.566e-06,
+            "gnomadg_amr": 0,
+            "gnomadg_remaining": 0,
+            "gnomade_mid": 0,
+            "gnomade_asj": 0,
+            "gnomadg_nfe": 0
+          }
+        },
+        "id": "rs534680258"
+      }
+    ],
+    "transcript_consequences": [
+      {
+        "protein_end": 1267,
+        "cds_end": 3799,
+        "codons": "Caa/Taa",
+        "loeuf": 1.1308,
+        "amino_acids": "Q/*",
+        "cds_start": 3799,
+        "gene_id": "ENSG00000198670",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000316300",
+        "consequence_terms": [
+          "stop_gained"
+        ],
+        "protein_start": 1267,
+        "variant_allele": "A",
+        "gene_symbol_source": "HGNC",
+        "conservation": 1.69,
+        "impact": "HIGH",
+        "strand": -1,
+        "gene_symbol": "LPA",
+        "lof": "HC",
+        "cdna_start": 3860,
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "PERCENTILE:0.620447493058958,GERP_DIST:-1339.28664800299,BP_DIST:2309,DIST_FROM_LAST_EXON:2148,50_BP_RULE:PASS,ANN_ORF:608.719,MAX_ORF:608.719",
+        "cdna_end": 3860,
+        "phaplo": 0.14950555730429
+      },
+      {
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670",
+        "cds_start": 3796,
+        "amino_acids": "Q/*",
+        "ptriplo": 0.120390560367838,
+        "consequence_terms": [
+          "stop_gained"
+        ],
+        "transcript_id": "ENST00000870146",
+        "biotype": "protein_coding",
+        "cds_end": 3796,
+        "protein_end": 1266,
+        "codons": "Caa/Taa",
+        "lof": "HC",
+        "hgnc_id": "HGNC:6667",
+        "cdna_start": 3858,
+        "cdna_end": 3858,
+        "lof_info": "PERCENTILE:0.620261437908497,GERP_DIST:-1339.28664800299,BP_DIST:2309,DIST_FROM_LAST_EXON:2148,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "phaplo": 0.14950555730429,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "protein_start": 1266,
+        "conservation": 1.69,
+        "strand": -1,
+        "impact": "HIGH",
+        "gene_symbol": "LPA"
+      },
+      {
+        "gene_symbol": "LPA",
+        "strand": -1,
+        "impact": "MODIFIER",
+        "conservation": 1.69,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "phaplo": 0.14950555730429,
+        "consequence_terms": [
+          "intron_variant"
+        ],
+        "transcript_id": "ENST00000870147",
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "gene_id": "ENSG00000198670",
+        "hgnc_id": "HGNC:6667",
+        "loeuf": 1.1308
+      },
+      {
+        "cdna_start": 3861,
+        "hgnc_id": "HGNC:6667",
+        "lof": "HC",
+        "phaplo": 0.14950555730429,
+        "cdna_end": 3861,
+        "lof_info": "PERCENTILE:0.620447493058958,GERP_DIST:-1339.28664800299,BP_DIST:2309,DIST_FROM_LAST_EXON:2148,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "conservation": 1.69,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "A",
+        "protein_start": 1267,
+        "gene_symbol": "LPA",
+        "strand": -1,
+        "impact": "HIGH",
+        "gene_id": "ENSG00000198670",
+        "amino_acids": "Q/*",
+        "cds_start": 3799,
+        "loeuf": 1.1308,
+        "consequence_terms": [
+          "stop_gained"
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001138145",
+        "ptriplo": 0.120390560367838,
+        "cds_end": 3799,
+        "protein_end": 1267,
+        "codons": "Caa/Taa"
+      }
+    ],
+    "seq_region_name": "6",
+    "allele_string": "G/A",
+    "input": "6 160589701 160589701 G/A 1",
+    "id": "6_160589701_G/A",
+    "most_severe_consequence": "stop_gained",
+    "assembly_name": "GRCh38",
+    "start": 160589701,
+    "strand": 1,
+    "end": 160589701
+  }
+]

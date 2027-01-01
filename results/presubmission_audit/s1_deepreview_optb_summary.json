@@ -1,0 +1,199 @@
+{
+  "kriging_rss_1000g_eur": {
+    "EUR_LPA_GCST90468081": {
+      "N": 394642,
+      "snps": 438,
+      "estimate_s_rss": 0.1379,
+      "z_std_diff": {
+        "rs118039278": 22.46,
+        "rs55730499": 28.64,
+        "rs10455872": 21.89
+      }
+    },
+    "EUR_CAD_GCST90132314_LPA": {
+      "N": 613021,
+      "snps": 450,
+      "estimate_s_rss": 0.1369,
+      "z_std_diff": {
+        "rs118039278": 2.89,
+        "rs55730499": 4.33,
+        "rs10455872": 3.48,
+        "rs186696265": 6.95
+      }
+    },
+    "EUR_PCSK9_syn51468818": {
+      "N": 34090,
+      "snps": 472,
+      "estimate_s_rss": 0.049,
+      "z_std_diff": {
+        "rs11591147": -30.33,
+        "rs472495": 0.43,
+        "rs7525503": 3.64
+      }
+    },
+    "EUR_LDLC_GCST90239658_PCSK9": {
+      "N": 1320016,
+      "snps": 429,
+      "estimate_s_rss": 0.1664,
+      "z_std_diff": {
+        "rs11591147": -49.0,
+        "rs472495": 1.84,
+        "rs7525503": 5.03
+      }
+    }
+  },
+  "gigastroke_2022_sas_las_GCST90104562": {
+    "cases": 705,
+    "controls": 7672,
+    "SAS_de_novo_LPA": {
+      "k": "2/5",
+      "or": 1.024,
+      "ci": [
+        0.592,
+        1.771
+      ],
+      "p": 0.9337,
+      "Q": 0.84,
+      "Qp": 0.359,
+      "snps": [
+        "rs73596816->rs60700834(r2=0.919)",
+        "rs144579839(direct)"
+      ]
+    },
+    "EUR_proj_LPA": {
+      "k": "2/4",
+      "or": 0.564,
+      "ci": [
+        0.148,
+        2.153
+      ],
+      "p": 0.4019,
+      "Q": 1.07,
+      "Qp": 0.301,
+      "snps": [
+        "rs62439764->rs7453324(r2=1.000)",
+        "rs1247513(direct)"
+      ]
+    },
+    "EUR_proj_PCSK9": {
+      "k": "1/3",
+      "or": 2.421,
+      "ci": [
+        0.773,
+        7.584
+      ],
+      "p": 0.1291,
+      "snps": [
+        "rs472495(direct)"
+      ]
+    },
+    "SAS_de_novo_PCSK9": {
+      "k": "0/1",
+      "note": "rs2495477 absent, no r2>=0.80 SAS proxy"
+    }
+  },
+  "pcsk9_eur_rs11591147_loo": {
+    "CAD_all3_RE": {
+      "or": 0.7937,
+      "ci": [
+        0.749,
+        0.841
+      ],
+      "p": 5.26e-15
+    },
+    "CAD_excl_rs11591147_2snp_FE": {
+      "or": 0.7677,
+      "ci": [
+        0.7222,
+        0.8161
+      ],
+      "p": 2.43e-17
+    },
+    "CAD_only_rs11591147": {
+      "or": 0.8042,
+      "ci": [
+        0.7738,
+        0.8357
+      ],
+      "p": 1.32e-28
+    },
+    "LDLC_all3_FE": {
+      "beta": -0.3732,
+      "ci": [
+        -0.3813,
+        -0.3651
+      ]
+    },
+    "LDLC_excl_rs11591147_2snp_FE": {
+      "beta": -0.3631,
+      "ci": [
+        -0.3805,
+        -0.3457
+      ]
+    },
+    "T2D_excl_rs11591147_2snp_FE": {
+      "or": 0.9272,
+      "ci": [
+        0.8573,
+        1.0028
+      ],
+      "p": 0.0588
+    }
+  },
+  "unbiased_wahlund_an_weighted": {
+    "LPA_15_all83": {
+      "naive_hom": 187.71,
+      "naive_pan": 124.67,
+      "W_raw": 1.506,
+      "unbiased_hom": 173.58,
+      "unbiased_pan": 124.49,
+      "W_unbiased": 1.394,
+      "E_null_analytic": 1.117,
+      "W_over_Enull": 1.348
+    },
+    "LPA_15_nonCAO82": {
+      "naive_hom": 188.48,
+      "naive_pan": 125.23,
+      "W_raw": 1.505,
+      "unbiased_hom": 174.38,
+      "unbiased_pan": 125.05,
+      "W_unbiased": 1.394,
+      "E_null_analytic": 1.116,
+      "W_over_Enull": 1.349
+    },
+    "LPA_14_excl_Ex16": {
+      "naive_hom": 161.49,
+      "naive_pan": 106.1,
+      "W_raw": 1.522,
+      "unbiased_hom": 148.33,
+      "unbiased_pan": 105.94,
+      "W_unbiased": 1.4,
+      "E_null_analytic": 1.127,
+      "W_over_Enull": 1.35
+    },
+    "PCSK9_2_all83": {
+      "naive_hom": 1.02,
+      "naive_pan": 0.04,
+      "W_raw": 26.479,
+      "unbiased_hom": 0.69,
+      "unbiased_pan": 0.04,
+      "W_unbiased": 19.583,
+      "E_null_analytic": 7.912,
+      "W_over_Enull": 3.347
+    },
+    "PCSK9_2_nonCAO82": {
+      "naive_hom": 0.19,
+      "naive_pan": 0.02,
+      "W_raw": 11.092,
+      "unbiased_hom": 0.06,
+      "unbiased_pan": 0.02,
+      "W_unbiased": 4.209,
+      "E_null_analytic": 11.246,
+      "W_over_Enull": 0.986
+    }
+  },
+  "huang_2022_genes_health_GCST90140952": {
+    "full_summary_stats_available": false,
+    "pmid": 35945198
+  }
+}

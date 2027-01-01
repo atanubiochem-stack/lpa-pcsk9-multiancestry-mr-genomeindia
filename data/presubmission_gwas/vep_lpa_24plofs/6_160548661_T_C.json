@@ -1,0 +1,177 @@
+[
+  {
+    "input": "6 160548661 160548661 T/C 1",
+    "id": "6_160548661_T/C",
+    "most_severe_consequence": "splice_acceptor_variant",
+    "transcript_consequences": [
+      {
+        "ptriplo": 0.120390560367838,
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "transcript_id": "ENST00000316300",
+        "biotype": "protein_coding",
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670",
+        "lof_info": "INTRON_SIZE:7365",
+        "phaplo": 0.14950555730429,
+        "lof": "HC",
+        "hgnc_id": "HGNC:6667",
+        "strand": -1,
+        "impact": "HIGH",
+        "gene_symbol": "LPA",
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "conservation": 1.85
+      },
+      {
+        "lof": "HC",
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "INTRON_SIZE:7365",
+        "phaplo": 0.14950555730429,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "C",
+        "conservation": 1.85,
+        "impact": "HIGH",
+        "strand": -1,
+        "gene_symbol": "LPA",
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000870146",
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000198670",
+        "loeuf": 1.1308,
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "transcript_id": "ENST00000870147",
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "conservation": 1.85,
+        "variant_allele": "C",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA",
+        "strand": -1,
+        "impact": "HIGH",
+        "hgnc_id": "HGNC:6667",
+        "lof": "HC",
+        "phaplo": 0.14950555730429,
+        "lof_info": "INTRON_SIZE:7365"
+      },
+      {
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001138145",
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "C",
+        "conservation": 1.85,
+        "impact": "HIGH",
+        "strand": -1,
+        "gene_symbol": "LPA",
+        "lof": "HC",
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "INTRON_SIZE:7365",
+        "phaplo": 0.14950555730429
+      }
+    ],
+    "colocated_variants": [
+      {
+        "id": "CS134280",
+        "start": 160548661,
+        "end": 160548661,
+        "seq_region_name": "6",
+        "strand": 1,
+        "phenotype_or_disease": 1,
+        "allele_string": "HGMD_MUTATION"
+      },
+      {
+        "id": "rs143431368",
+        "frequencies": {
+          "C": {
+            "gnomadg_mid": 0,
+            "gnomadg_afr": 0.0009865,
+            "gnomade_nfe": 0.002498,
+            "gnomade_sas": 0.0002435,
+            "gnomade_amr": 0.002169,
+            "gnomadg_ami": 0,
+            "gnomade_eas": 2.519e-05,
+            "eur": 0.0119,
+            "af": 0.0038,
+            "gnomade_afr": 0.0008664,
+            "gnomadg_eas": 0,
+            "eas": 0,
+            "amr": 0.0029,
+            "gnomadg_asj": 0.0008646,
+            "gnomadg_sas": 0.000207,
+            "gnomadg_remaining": 0.004253,
+            "gnomadg_amr": 0.002551,
+            "gnomade_mid": 0.0003471,
+            "gnomadg": 0.003947,
+            "gnomade_asj": 0.0008802,
+            "gnomadg_nfe": 0.002513,
+            "gnomade": 0.003166,
+            "gnomadg_fin": 0.03176,
+            "sas": 0.001,
+            "afr": 0.003,
+            "gnomade_remaining": 0.0027,
+            "gnomade_fin": 0.02833
+          }
+        },
+        "var_synonyms": {
+          "OMIM": [
+            152200.0005
+          ],
+          "ClinVar": [
+            "RCV001251435",
+            "VCV000975028",
+            "RCV003426017"
+          ]
+        },
+        "strand": 1,
+        "clin_sig": [
+          "benign"
+        ],
+        "phenotype_or_disease": 1,
+        "allele_string": "T/C/G",
+        "clin_sig_ref_allele": "T",
+        "start": 160548661,
+        "clin_sig_allele": "C:benign",
+        "end": 160548661,
+        "pubmed": [
+          29973585,
+          31186284,
+          36555767,
+          35606073,
+          28444229,
+          28320383,
+          28007139,
+          31806727,
+          33462484,
+          34226706,
+          29567679,
+          31865966,
+          38879448,
+          39082753
+        ],
+        "seq_region_name": "6"
+      }
+    ],
+    "allele_string": "T/C",
+    "seq_region_name": "6",
+    "strand": 1,
+    "start": 160548661,
+    "end": 160548661,
+    "assembly_name": "GRCh38"
+  }
+]

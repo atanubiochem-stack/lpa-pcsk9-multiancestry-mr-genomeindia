@@ -1,0 +1,162 @@
+[
+  {
+    "id": "6_160600924_-/A",
+    "seq_region_name": "6",
+    "assembly_name": "GRCh38",
+    "transcript_consequences": [
+      {
+        "strand": -1,
+        "protein_end": 1041,
+        "transcript_id": "ENST00000316300",
+        "cds_start": 3120,
+        "hgnc_id": "HGNC:6667",
+        "cds_end": 3121,
+        "variant_allele": "A",
+        "impact": "HIGH",
+        "cdna_end": 3182,
+        "lof_info": "PERCENTILE:0.509554140127389,GERP_DIST:-1339.28664800299,BP_DIST:2983,DIST_FROM_LAST_EXON:2822,50_BP_RULE:PASS,ANN_ORF:588.629,MAX_ORF:588.629",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000198670",
+        "lof": "HC",
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "ptriplo": 0.120390560367838,
+        "gene_symbol_source": "HGNC",
+        "phaplo": 0.14950555730429,
+        "codons": "-/T",
+        "protein_start": 1040,
+        "cdna_start": 3181,
+        "gene_symbol": "LPA",
+        "loeuf": 1.1308,
+        "amino_acids": "-/X",
+        "conservation": -1.309
+      },
+      {
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000198670",
+        "strand": -1,
+        "protein_end": 1040,
+        "cds_start": 3117,
+        "transcript_id": "ENST00000870146",
+        "hgnc_id": "HGNC:6667",
+        "cds_end": 3118,
+        "variant_allele": "A",
+        "impact": "HIGH",
+        "cdna_end": 3180,
+        "lof_info": "PERCENTILE:0.509313725490196,GERP_DIST:-1339.28664800299,BP_DIST:2983,DIST_FROM_LAST_EXON:2822,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "gene_symbol": "LPA",
+        "loeuf": 1.1308,
+        "amino_acids": "-/X",
+        "conservation": -1.309,
+        "lof": "HC",
+        "ptriplo": 0.120390560367838,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "gene_symbol_source": "HGNC",
+        "codons": "-/T",
+        "phaplo": 0.14950555730429,
+        "protein_start": 1039,
+        "cdna_start": 3179
+      },
+      {
+        "gene_id": "ENSG00000198670",
+        "biotype": "protein_coding",
+        "variant_allele": "A",
+        "impact": "HIGH",
+        "cds_end": 3121,
+        "lof_info": "PERCENTILE:0.537467700258398,GERP_DIST:-1339.28664800299,BP_DIST:2667,DIST_FROM_LAST_EXON:2506,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "cdna_end": 3183,
+        "strand": -1,
+        "hgnc_id": "HGNC:6667",
+        "transcript_id": "ENST00000870147",
+        "cds_start": 3120,
+        "protein_end": 1041,
+        "conservation": -1.309,
+        "loeuf": 1.1308,
+        "gene_symbol": "LPA",
+        "amino_acids": "-/X",
+        "gene_symbol_source": "HGNC",
+        "protein_start": 1040,
+        "cdna_start": 3182,
+        "phaplo": 0.14950555730429,
+        "codons": "-/T",
+        "lof": "HC",
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "ptriplo": 0.120390560367838
+      },
+      {
+        "phaplo": 0.14950555730429,
+        "codons": "-/T",
+        "protein_start": 1040,
+        "cdna_start": 3182,
+        "gene_symbol_source": "HGNC",
+        "ptriplo": 0.120390560367838,
+        "consequence_terms": [
+          "frameshift_variant"
+        ],
+        "lof": "HC",
+        "conservation": -1.309,
+        "amino_acids": "-/X",
+        "gene_symbol": "LPA",
+        "loeuf": 1.1308,
+        "lof_info": "PERCENTILE:0.509554140127389,GERP_DIST:-1339.28664800299,BP_DIST:2983,DIST_FROM_LAST_EXON:2822,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "cdna_end": 3183,
+        "cds_end": 3121,
+        "variant_allele": "A",
+        "impact": "HIGH",
+        "protein_end": 1041,
+        "hgnc_id": "HGNC:6667",
+        "transcript_id": "ENST00001138145",
+        "cds_start": 3120,
+        "strand": -1,
+        "gene_id": "ENSG00000198670",
+        "biotype": "protein_coding"
+      }
+    ],
+    "allele_string": "-/A",
+    "strand": 1,
+    "start": 160600924,
+    "end": 160600923,
+    "input": "6 160600923 160600923 C/CA 1",
+    "colocated_variants": [
+      {
+        "start": 160600924,
+        "strand": 1,
+        "frequencies": {
+          "A": {
+            "gnomade_eas": 0,
+            "gnomade_mid": 0,
+            "gnomadg_eas": 0,
+            "gnomadg_fin": 0,
+            "gnomade_amr": 0,
+            "gnomadg_ami": 0,
+            "gnomadg_afr": 0,
+            "gnomadg_remaining": 0,
+            "gnomade_nfe": 1.799e-06,
+            "gnomade_remaining": 0,
+            "gnomadg_mid": 0,
+            "gnomade_sas": 5.802e-05,
+            "gnomade": 4.794e-06,
+            "gnomadg": 6.574e-06,
+            "gnomade_afr": 0,
+            "gnomadg_sas": 0.0002074,
+            "gnomadg_nfe": 0,
+            "gnomadg_asj": 0,
+            "gnomade_fin": 0,
+            "gnomade_asj": 0,
+            "gnomadg_amr": 0
+          }
+        },
+        "id": "rs753812356",
+        "seq_region_name": "6",
+        "allele_string": "AAAAAAA/AAAAAA/AAAAAAAA",
+        "end": 160600930
+      }
+    ],
+    "most_severe_consequence": "frameshift_variant"
+  }
+]

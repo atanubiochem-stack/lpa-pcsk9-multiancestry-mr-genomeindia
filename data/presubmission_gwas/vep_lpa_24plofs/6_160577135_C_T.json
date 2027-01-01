@@ -1,0 +1,151 @@
+[
+  {
+    "assembly_name": "GRCh38",
+    "end": 160577135,
+    "strand": 1,
+    "start": 160577135,
+    "allele_string": "C/T",
+    "seq_region_name": "6",
+    "colocated_variants": [
+      {
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM1319134"
+          ]
+        },
+        "somatic": 1,
+        "id": "COSV60301683",
+        "start": 160577135,
+        "end": 160577135,
+        "seq_region_name": "6",
+        "strand": 1,
+        "phenotype_or_disease": 1,
+        "allele_string": "COSMIC_MUTATION"
+      },
+      {
+        "id": "rs200099994",
+        "frequencies": {
+          "T": {
+            "gnomade_amr": 0.0001342,
+            "gnomadg_ami": 0,
+            "eur": 0,
+            "gnomade_eas": 0.0003024,
+            "af": 0.0004,
+            "gnomade_afr": 0.0001495,
+            "gnomadg_eas": 0.0005814,
+            "amr": 0,
+            "eas": 0.002,
+            "gnomadg_asj": 0,
+            "gnomadg_sas": 0.001453,
+            "gnomadg_mid": 0,
+            "gnomadg_afr": 0.0001204,
+            "gnomade_nfe": 0.0001745,
+            "gnomade_sas": 0.000429,
+            "gnomade": 0.0001875,
+            "gnomadg_fin": 0,
+            "sas": 0,
+            "afr": 0,
+            "gnomade_remaining": 0.0003315,
+            "gnomade_fin": 0,
+            "gnomade_mid": 0,
+            "gnomadg_remaining": 0,
+            "gnomadg_amr": 6.546e-05,
+            "gnomadg": 0.000184,
+            "gnomade_asj": 0,
+            "gnomadg_nfe": 0.0001765
+          }
+        },
+        "allele_string": "C/T",
+        "strand": 1,
+        "seq_region_name": "6",
+        "start": 160577135,
+        "end": 160577135
+      }
+    ],
+    "transcript_consequences": [
+      {
+        "impact": "HIGH",
+        "strand": -1,
+        "gene_symbol": "LPA",
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "conservation": 1.69,
+        "lof_info": "INTRON_SIZE:19564",
+        "phaplo": 0.14950555730429,
+        "lof": "HC",
+        "hgnc_id": "HGNC:6667",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000316300",
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670"
+      },
+      {
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00000870146",
+        "ptriplo": 0.120390560367838,
+        "gene_id": "ENSG00000198670",
+        "loeuf": 1.1308,
+        "phaplo": 0.14950555730429,
+        "lof_info": "INTRON_SIZE:19564",
+        "hgnc_id": "HGNC:6667",
+        "lof": "HC",
+        "gene_symbol": "LPA",
+        "strand": -1,
+        "impact": "HIGH",
+        "conservation": 1.69,
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC"
+      },
+      {
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670",
+        "ptriplo": 0.120390560367838,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "transcript_id": "ENST00000870147",
+        "biotype": "protein_coding",
+        "lof": "HC",
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "INTRON_SIZE:19564",
+        "phaplo": 0.14950555730429,
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "T",
+        "conservation": 1.69,
+        "strand": -1,
+        "impact": "HIGH",
+        "gene_symbol": "LPA"
+      },
+      {
+        "ptriplo": 0.120390560367838,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "biotype": "protein_coding",
+        "transcript_id": "ENST00001138145",
+        "loeuf": 1.1308,
+        "gene_id": "ENSG00000198670",
+        "strand": -1,
+        "impact": "HIGH",
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC",
+        "variant_allele": "T",
+        "conservation": 1.69,
+        "lof_info": "INTRON_SIZE:19564",
+        "phaplo": 0.14950555730429,
+        "lof": "HC",
+        "hgnc_id": "HGNC:6667"
+      }
+    ],
+    "most_severe_consequence": "splice_donor_variant",
+    "input": "6 160577135 160577135 C/T 1",
+    "id": "6_160577135_C/T"
+  }
+]

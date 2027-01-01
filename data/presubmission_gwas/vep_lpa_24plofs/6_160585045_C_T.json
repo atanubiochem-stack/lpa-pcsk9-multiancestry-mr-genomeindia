@@ -1,0 +1,447 @@
+[
+  {
+    "assembly_name": "GRCh38",
+    "seq_region_name": "6",
+    "input": "6 160585045 160585045 C/T 1",
+    "allele_string": "C/T",
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "phaplo": 0.14950555730429,
+        "lof_info": "INTRON_SIZE:6341",
+        "gene_symbol": "LPA",
+        "opentargets": [
+          {
+            "OpenTargets_gwasDiseases": "EFO_0006925",
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasDiseases": "EFO_0022328"
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_gwasDiseases": "EFO_0010733",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_qtlGeneId": null
+          },
+          {
+            "OpenTargets_qtlGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": "",
+            "OpenTargets_gwasGeneId": "",
+            "OpenTargets_gwasDiseases": "",
+            "OpenTargets_qtlBiosampleName": "blood plasma"
+          },
+          {
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "EFO_0022265",
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "OBA_2050296|OBA_VT0005144|EFO_0020947",
+            "OpenTargets_qtlGeneId": null
+          },
+          {
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasDiseases": "EFO_0004612",
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasDiseases": "EFO_0005680",
+            "OpenTargets_gwasLocusToGeneScore": 0.928886711597443,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_qtlBiosampleName": null
+          }
+        ],
+        "impact": "HIGH",
+        "transcript_id": "ENST00000316300",
+        "variant_allele": "T",
+        "ptriplo": 0.120390560367838,
+        "conservation": 0.715,
+        "hgnc_id": "HGNC:6667",
+        "gene_id": "ENSG00000198670",
+        "lof": "HC",
+        "biotype": "protein_coding",
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "strand": -1,
+        "loeuf": 1.1308
+      },
+      {
+        "gene_symbol": "LPA",
+        "lof_info": "INTRON_SIZE:6341",
+        "phaplo": 0.14950555730429,
+        "gene_symbol_source": "HGNC",
+        "ptriplo": 0.120390560367838,
+        "variant_allele": "T",
+        "conservation": 0.715,
+        "hgnc_id": "HGNC:6667",
+        "transcript_id": "ENST00000870146",
+        "opentargets": [
+          {
+            "OpenTargets_gwasDiseases": "EFO_0006925",
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasDiseases": "EFO_0022328"
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "EFO_0010733",
+            "OpenTargets_qtlGeneId": null
+          },
+          {
+            "OpenTargets_gwasDiseases": "",
+            "OpenTargets_gwasLocusToGeneScore": "",
+            "OpenTargets_gwasGeneId": "",
+            "OpenTargets_qtlGeneId": "ENSG00000198670",
+            "OpenTargets_qtlBiosampleName": "blood plasma"
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "EFO_0022265"
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasDiseases": "OBA_2050296|OBA_VT0005144|EFO_0020947",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670"
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_gwasDiseases": "EFO_0004612",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_qtlGeneId": null
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_gwasDiseases": "EFO_0005680",
+            "OpenTargets_gwasLocusToGeneScore": 0.928886711597443,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_qtlGeneId": null
+          }
+        ],
+        "impact": "HIGH",
+        "gene_id": "ENSG00000198670",
+        "lof": "HC",
+        "biotype": "protein_coding",
+        "loeuf": 1.1308,
+        "strand": -1,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ]
+      },
+      {
+        "ptriplo": 0.120390560367838,
+        "variant_allele": "T",
+        "conservation": 0.715,
+        "hgnc_id": "HGNC:6667",
+        "opentargets": [
+          {
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "EFO_0006925",
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_gwasDiseases": "EFO_0022328",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "EFO_0010733",
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlBiosampleName": "blood plasma",
+            "OpenTargets_gwasDiseases": "",
+            "OpenTargets_gwasLocusToGeneScore": "",
+            "OpenTargets_gwasGeneId": "",
+            "OpenTargets_qtlGeneId": "ENSG00000198670"
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_gwasDiseases": "EFO_0022265",
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_qtlGeneId": null
+          },
+          {
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "OBA_2050296|OBA_VT0005144|EFO_0020947",
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasDiseases": "EFO_0004612",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_gwasDiseases": "EFO_0005680",
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.928886711597443,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_qtlBiosampleName": null
+          }
+        ],
+        "impact": "HIGH",
+        "transcript_id": "ENST00000870147",
+        "lof_info": "INTRON_SIZE:6341",
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC",
+        "phaplo": 0.14950555730429,
+        "strand": -1,
+        "loeuf": 1.1308,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "gene_id": "ENSG00000198670",
+        "biotype": "protein_coding",
+        "lof": "HC"
+      },
+      {
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:6667",
+        "ptriplo": 0.120390560367838,
+        "conservation": 0.715,
+        "opentargets": [
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "EFO_0006925",
+            "OpenTargets_qtlGeneId": null
+          },
+          {
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "EFO_0022328",
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_gwasDiseases": "EFO_0010733",
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlGeneId": "ENSG00000198670",
+            "OpenTargets_gwasGeneId": "",
+            "OpenTargets_gwasLocusToGeneScore": "",
+            "OpenTargets_gwasDiseases": "",
+            "OpenTargets_qtlBiosampleName": "blood plasma"
+          },
+          {
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasDiseases": "EFO_0022265",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasDiseases": "OBA_2050296|OBA_VT0005144|EFO_0020947",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.926548421382904,
+            "OpenTargets_gwasDiseases": "EFO_0004612",
+            "OpenTargets_qtlBiosampleName": null
+          },
+          {
+            "OpenTargets_qtlBiosampleName": null,
+            "OpenTargets_qtlGeneId": null,
+            "OpenTargets_gwasGeneId": "ENSG00000198670",
+            "OpenTargets_gwasLocusToGeneScore": 0.928886711597443,
+            "OpenTargets_gwasDiseases": "EFO_0005680"
+          }
+        ],
+        "impact": "HIGH",
+        "transcript_id": "ENST00001138145",
+        "lof_info": "INTRON_SIZE:6341",
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC",
+        "phaplo": 0.14950555730429,
+        "strand": -1,
+        "loeuf": 1.1308,
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "gene_id": "ENSG00000198670",
+        "lof": "HC",
+        "biotype": "protein_coding"
+      }
+    ],
+    "end": 160585045,
+    "id": "6_160585045_C/T",
+    "strand": 1,
+    "start": 160585045,
+    "most_severe_consequence": "splice_donor_variant",
+    "colocated_variants": [
+      {
+        "somatic": 1,
+        "strand": 1,
+        "end": 160585045,
+        "phenotype_or_disease": 1,
+        "start": 160585045,
+        "id": "COSV108142826",
+        "allele_string": "COSMIC_MUTATION",
+        "seq_region_name": "6",
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM10644544"
+          ]
+        }
+      },
+      {
+        "start": 160585045,
+        "phenotype_or_disease": 1,
+        "id": "CS992248",
+        "end": 160585045,
+        "allele_string": "HGMD_MUTATION",
+        "seq_region_name": "6",
+        "strand": 1
+      },
+      {
+        "clin_sig": [
+          "benign",
+          "likely_benign",
+          "pathogenic"
+        ],
+        "end": 160585045,
+        "id": "rs41272114",
+        "phenotype_or_disease": 1,
+        "start": 160585045,
+        "pubmed": [
+          24033266,
+          29973585,
+          27329291,
+          26896185,
+          24925971,
+          32825847,
+          28512139,
+          29212778,
+          35606073,
+          28444229,
+          28320383,
+          36294361,
+          28007139,
+          35393538,
+          25208887,
+          27074913,
+          31806727,
+          33462484,
+          29659562,
+          37163057,
+          28586362,
+          34325833,
+          32487729,
+          29449329,
+          29567679,
+          30315151,
+          31865966,
+          11285247,
+          38542510,
+          38879448,
+          39082753,
+          39980866,
+          39449055,
+          40545721
+        ],
+        "var_synonyms": {
+          "ClinVar": [
+            "RCV005355789",
+            "RCV000455185",
+            "VCV000403043",
+            "RCV001823905"
+          ],
+          "OMIM": [
+            152200.0003
+          ]
+        },
+        "seq_region_name": "6",
+        "allele_string": "C/A/T",
+        "clin_sig_ref_allele": "C",
+        "frequencies": {
+          "T": {
+            "gnomade_fin": 0.04778,
+            "gnomadg_eas": 0.0003864,
+            "gnomade_nfe": 0.03651,
+            "gnomade_mid": 0.02957,
+            "gnomadg_sas": 0.03712,
+            "gnomadg_mid": 0.01701,
+            "afr": 0.0023,
+            "gnomadg_asj": 0.02392,
+            "eur": 0.0308,
+            "af": 0.0234,
+            "gnomadg_remaining": 0.02505,
+            "gnomade_afr": 0.005832,
+            "amr": 0.0778,
+            "gnomadg_ami": 0.01425,
+            "gnomade_sas": 0.03391,
+            "eas": 0,
+            "gnomade_asj": 0.02604,
+            "gnomade": 0.03669,
+            "gnomadg_afr": 0.007437,
+            "sas": 0.0297,
+            "gnomadg": 0.03004,
+            "gnomadg_nfe": 0.03647,
+            "gnomade_eas": 0.0005796,
+            "gnomadg_fin": 0.05286,
+            "gnomade_remaining": 0.03488,
+            "gnomade_amr": 0.09784,
+            "gnomadg_amr": 0.05823
+          }
+        },
+        "clin_sig_allele": "T:pathogenic;T:likely_benign;T:benign",
+        "strand": 1
+      }
+    ]
+  }
+]

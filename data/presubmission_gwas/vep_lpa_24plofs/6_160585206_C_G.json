@@ -1,0 +1,151 @@
+[
+  {
+    "seq_region_name": "6",
+    "allele_string": "C/G",
+    "assembly_name": "GRCh38",
+    "transcript_consequences": [
+      {
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "lof": "HC",
+        "loeuf": 1.1308,
+        "gene_symbol_source": "HGNC",
+        "conservation": 1.64,
+        "gene_symbol": "LPA",
+        "phaplo": 0.14950555730429,
+        "ptriplo": 0.120390560367838,
+        "hgnc_id": "HGNC:6667",
+        "impact": "HIGH",
+        "lof_info": "INTRON_SIZE:1243",
+        "strand": -1,
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "transcript_id": "ENST00000316300",
+        "gene_id": "ENSG00000198670"
+      },
+      {
+        "conservation": 1.64,
+        "phaplo": 0.14950555730429,
+        "gene_symbol": "LPA",
+        "loeuf": 1.1308,
+        "gene_symbol_source": "HGNC",
+        "lof": "HC",
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "transcript_id": "ENST00000870146",
+        "gene_id": "ENSG00000198670",
+        "variant_allele": "G",
+        "biotype": "protein_coding",
+        "strand": -1,
+        "lof_info": "INTRON_SIZE:1243",
+        "hgnc_id": "HGNC:6667",
+        "impact": "HIGH",
+        "ptriplo": 0.120390560367838
+      },
+      {
+        "gene_symbol_source": "HGNC",
+        "loeuf": 1.1308,
+        "phaplo": 0.14950555730429,
+        "gene_symbol": "LPA",
+        "conservation": 1.64,
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "lof": "HC",
+        "strand": -1,
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "gene_id": "ENSG00000198670",
+        "transcript_id": "ENST00000870147",
+        "ptriplo": 0.120390560367838,
+        "hgnc_id": "HGNC:6667",
+        "impact": "HIGH",
+        "lof_info": "INTRON_SIZE:1243"
+      },
+      {
+        "lof": "HC",
+        "consequence_terms": [
+          "splice_acceptor_variant"
+        ],
+        "phaplo": 0.14950555730429,
+        "gene_symbol": "LPA",
+        "conservation": 1.64,
+        "gene_symbol_source": "HGNC",
+        "loeuf": 1.1308,
+        "impact": "HIGH",
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "INTRON_SIZE:1243",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "variant_allele": "G",
+        "gene_id": "ENSG00000198670",
+        "transcript_id": "ENST00001138145",
+        "strand": -1
+      }
+    ],
+    "start": 160585206,
+    "input": "6 160585206 160585206 C/G 1",
+    "colocated_variants": [
+      {
+        "phenotype_or_disease": 1,
+        "allele_string": "COSMIC_MUTATION",
+        "somatic": 1,
+        "seq_region_name": "6",
+        "end": 160585206,
+        "id": "COSV107338022",
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM10416002"
+          ]
+        },
+        "strand": 1,
+        "start": 160585206
+      },
+      {
+        "start": 160585206,
+        "strand": 1,
+        "frequencies": {
+          "G": {
+            "gnomadg_remaining": 0,
+            "gnomade_amr": 0,
+            "gnomade_eas": 0,
+            "gnomadg": 3.948e-05,
+            "sas": 0.002,
+            "gnomadg_sas": 0.0006221,
+            "gnomadg_afr": 0,
+            "amr": 0,
+            "gnomadg_eas": 0,
+            "gnomade_nfe": 1.079e-05,
+            "gnomade_mid": 0,
+            "gnomadg_asj": 0,
+            "gnomade_fin": 0,
+            "eur": 0,
+            "afr": 0,
+            "gnomadg_amr": 0,
+            "gnomade_sas": 0.0005217,
+            "gnomade_afr": 0,
+            "gnomadg_ami": 0,
+            "gnomade_remaining": 3.313e-05,
+            "af": 0.0004,
+            "gnomade": 4.037e-05,
+            "gnomadg_nfe": 4.413e-05,
+            "gnomadg_fin": 0,
+            "gnomade_asj": 0,
+            "eas": 0,
+            "gnomadg_mid": 0
+          }
+        },
+        "allele_string": "C/G/T",
+        "id": "rs199536939",
+        "end": 160585206,
+        "seq_region_name": "6"
+      }
+    ],
+    "strand": 1,
+    "most_severe_consequence": "splice_acceptor_variant",
+    "end": 160585206,
+    "id": "6_160585206_C/G"
+  }
+]

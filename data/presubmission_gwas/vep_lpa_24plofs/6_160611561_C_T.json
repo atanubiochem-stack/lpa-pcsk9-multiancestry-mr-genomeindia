@@ -1,0 +1,151 @@
+[
+  {
+    "allele_string": "C/T",
+    "seq_region_name": "6",
+    "input": "6 160611561 160611561 C/T 1",
+    "end": 160611561,
+    "start": 160611561,
+    "colocated_variants": [
+      {
+        "phenotype_or_disease": 1,
+        "start": 160611561,
+        "id": "COSV60304913",
+        "allele_string": "COSMIC_MUTATION",
+        "somatic": 1,
+        "strand": 1,
+        "end": 160611561,
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM3860166"
+          ]
+        },
+        "seq_region_name": "6"
+      },
+      {
+        "allele_string": "C/A/T",
+        "frequencies": {
+          "T": {
+            "sas": 0.0061,
+            "gnomade_fin": 4.12e-05,
+            "gnomadg_sas": 0.004597,
+            "gnomadg_asj": 0,
+            "gnomadg_remaining": 0,
+            "gnomadg_amr": 0.0003281,
+            "gnomade_mid": 0.001049,
+            "gnomade_remaining": 0.0004816,
+            "amr": 0,
+            "gnomade_nfe": 0.0001737,
+            "gnomadg_fin": 0,
+            "gnomade_asj": 0,
+            "gnomadg_eas": 0.0003891,
+            "gnomadg_mid": 0,
+            "gnomade_eas": 5.039e-05,
+            "gnomade_afr": 0.0002993,
+            "gnomade_amr": 8.946e-05,
+            "eas": 0,
+            "gnomadg_nfe": 0.0001768,
+            "eur": 0,
+            "gnomadg_ami": 0,
+            "afr": 0,
+            "af": 0.0012,
+            "gnomade": 0.000486,
+            "gnomadg": 0.000389,
+            "gnomadg_afr": 0.0004358,
+            "gnomade_sas": 0.005361
+          }
+        },
+        "start": 160611561,
+        "id": "rs559580002",
+        "end": 160611561,
+        "seq_region_name": "6",
+        "strand": 1
+      }
+    ],
+    "assembly_name": "GRCh38",
+    "most_severe_consequence": "splice_donor_variant",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "lof": "HC",
+        "hgnc_id": "HGNC:6667",
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000316300",
+        "lof_info": "INTRON_SIZE:4903",
+        "ptriplo": 0.120390560367838,
+        "loeuf": 1.1308,
+        "biotype": "protein_coding",
+        "conservation": 1.66,
+        "phaplo": 0.14950555730429,
+        "gene_symbol": "LPA",
+        "gene_id": "ENSG00000198670",
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "impact": "HIGH",
+        "strand": -1
+      },
+      {
+        "phaplo": 0.14950555730429,
+        "conservation": 1.66,
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "loeuf": 1.1308,
+        "lof_info": "INTRON_SIZE:4903",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00000870146",
+        "lof": "HC",
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:6667",
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "strand": -1,
+        "impact": "HIGH",
+        "gene_id": "ENSG00000198670",
+        "gene_symbol": "LPA"
+      },
+      {
+        "gene_id": "ENSG00000198670",
+        "gene_symbol": "LPA",
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "strand": -1,
+        "impact": "HIGH",
+        "lof_info": "INTRON_SIZE:4903",
+        "transcript_id": "ENST00000870147",
+        "gene_symbol_source": "HGNC",
+        "lof": "HC",
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:6667",
+        "conservation": 1.66,
+        "phaplo": 0.14950555730429,
+        "biotype": "protein_coding",
+        "ptriplo": 0.120390560367838,
+        "loeuf": 1.1308
+      },
+      {
+        "lof": "HC",
+        "variant_allele": "T",
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "INTRON_SIZE:4903",
+        "gene_symbol_source": "HGNC",
+        "transcript_id": "ENST00001138145",
+        "ptriplo": 0.120390560367838,
+        "loeuf": 1.1308,
+        "conservation": 1.66,
+        "phaplo": 0.14950555730429,
+        "biotype": "protein_coding",
+        "gene_symbol": "LPA",
+        "gene_id": "ENSG00000198670",
+        "consequence_terms": [
+          "splice_donor_variant"
+        ],
+        "strand": -1,
+        "impact": "HIGH"
+      }
+    ],
+    "id": "6_160611561_C/T"
+  }
+]

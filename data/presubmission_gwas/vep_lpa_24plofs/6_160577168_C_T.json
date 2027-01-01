@@ -1,0 +1,177 @@
+[
+  {
+    "most_severe_consequence": "stop_gained",
+    "start": 160577168,
+    "id": "6_160577168_C/T",
+    "strand": 1,
+    "transcript_consequences": [
+      {
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA",
+        "cdna_start": 4660,
+        "codons": "tgG/tgA",
+        "cds_end": 4599,
+        "variant_allele": "T",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "impact": "HIGH",
+        "amino_acids": "W/*",
+        "transcript_id": "ENST00000316300",
+        "phaplo": 0.14950555730429,
+        "protein_end": 1533,
+        "strand": -1,
+        "lof": "HC",
+        "consequence_terms": [
+          "stop_gained"
+        ],
+        "gene_id": "ENSG00000198670",
+        "cdna_end": 4660,
+        "loeuf": 1.1308,
+        "cds_start": 4599,
+        "lof_info": "PERCENTILE:0.751102400783929,GERP_DIST:-1339.28664800299,BP_DIST:1513,DIST_FROM_LAST_EXON:1352,50_BP_RULE:PASS,ANN_ORF:629.388,MAX_ORF:629.388",
+        "hgnc_id": "HGNC:6667",
+        "conservation": -2.57,
+        "protein_start": 1533
+      },
+      {
+        "consequence_terms": [
+          "stop_gained"
+        ],
+        "gene_id": "ENSG00000198670",
+        "strand": -1,
+        "lof": "HC",
+        "cds_start": 4596,
+        "hgnc_id": "HGNC:6667",
+        "lof_info": "PERCENTILE:0.750980392156863,GERP_DIST:-1339.28664800299,BP_DIST:1513,DIST_FROM_LAST_EXON:1352,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "conservation": -2.57,
+        "protein_start": 1532,
+        "cdna_end": 4658,
+        "loeuf": 1.1308,
+        "cds_end": 4596,
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA",
+        "cdna_start": 4658,
+        "codons": "tgG/tgA",
+        "phaplo": 0.14950555730429,
+        "protein_end": 1532,
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "impact": "HIGH",
+        "amino_acids": "W/*",
+        "transcript_id": "ENST00000870146"
+      },
+      {
+        "cds_start": 4281,
+        "lof_info": "PERCENTILE:0.737467700258398,GERP_DIST:-1339.28664800299,BP_DIST:1513,DIST_FROM_LAST_EXON:1352,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "hgnc_id": "HGNC:6667",
+        "conservation": -2.57,
+        "protein_start": 1427,
+        "cdna_end": 4343,
+        "loeuf": 1.1308,
+        "consequence_terms": [
+          "stop_gained"
+        ],
+        "gene_id": "ENSG00000198670",
+        "strand": -1,
+        "lof": "HC",
+        "phaplo": 0.14950555730429,
+        "protein_end": 1427,
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "impact": "HIGH",
+        "amino_acids": "W/*",
+        "transcript_id": "ENST00000870147",
+        "cds_end": 4281,
+        "variant_allele": "T",
+        "gene_symbol_source": "HGNC",
+        "gene_symbol": "LPA",
+        "cdna_start": 4343,
+        "codons": "tgG/tgA"
+      },
+      {
+        "protein_start": 1533,
+        "conservation": -2.57,
+        "lof_info": "PERCENTILE:0.751102400783929,GERP_DIST:-1339.28664800299,BP_DIST:1513,DIST_FROM_LAST_EXON:1352,50_BP_RULE:PASS,PHYLOCSF_TOO_SHORT",
+        "hgnc_id": "HGNC:6667",
+        "cds_start": 4599,
+        "loeuf": 1.1308,
+        "cdna_end": 4661,
+        "gene_id": "ENSG00000198670",
+        "consequence_terms": [
+          "stop_gained"
+        ],
+        "lof": "HC",
+        "strand": -1,
+        "protein_end": 1533,
+        "phaplo": 0.14950555730429,
+        "transcript_id": "ENST00001138145",
+        "impact": "HIGH",
+        "amino_acids": "W/*",
+        "ptriplo": 0.120390560367838,
+        "biotype": "protein_coding",
+        "variant_allele": "T",
+        "cds_end": 4599,
+        "codons": "tgG/tgA",
+        "cdna_start": 4661,
+        "gene_symbol": "LPA",
+        "gene_symbol_source": "HGNC"
+      }
+    ],
+    "allele_string": "C/T",
+    "end": 160577168,
+    "colocated_variants": [
+      {
+        "phenotype_or_disease": 1,
+        "var_synonyms": {
+          "COSMIC": [
+            "COSM6702248"
+          ]
+        },
+        "somatic": 1,
+        "end": 160577168,
+        "start": 160577168,
+        "strand": 1,
+        "id": "COSV60310748",
+        "allele_string": "COSMIC_MUTATION",
+        "seq_region_name": "6"
+      },
+      {
+        "seq_region_name": "6",
+        "allele_string": "C/A/G/T",
+        "id": "rs773026456",
+        "start": 160577168,
+        "strand": 1,
+        "end": 160577168,
+        "frequencies": {
+          "T": {
+            "gnomade": 1.437e-05,
+            "gnomadg_mid": 0,
+            "gnomade_afr": 0,
+            "gnomadg_eas": 0,
+            "gnomade_amr": 2.236e-05,
+            "gnomadg": 1.973e-05,
+            "gnomadg_afr": 0,
+            "gnomadg_sas": 0.0006227,
+            "gnomadg_ami": 0,
+            "gnomadg_remaining": 0,
+            "gnomade_sas": 0.0002087,
+            "gnomadg_asj": 0,
+            "gnomade_remaining": 1.656e-05,
+            "gnomadg_nfe": 0,
+            "gnomadg_fin": 0,
+            "gnomade_asj": 0,
+            "gnomade_nfe": 8.994e-07,
+            "gnomade_mid": 0,
+            "gnomade_eas": 0,
+            "gnomadg_amr": 0,
+            "gnomade_fin": 0
+          }
+        }
+      }
+    ],
+    "input": "6 160577168 160577168 C/T 1",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "6"
+  }
+]

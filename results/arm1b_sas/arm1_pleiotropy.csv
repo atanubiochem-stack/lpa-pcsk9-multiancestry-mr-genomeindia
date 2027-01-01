@@ -1,0 +1,5 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval
+LPA,PanUKBB_CSA_411.4,Coronary Artery Disease,Plasma Lipoprotein(a) lowering,0.303490737933748,0.476680965291823,0.569592452905303
+LPA,PanUKBB_CSA_I63,Ischaemic Stroke,Plasma Lipoprotein(a) lowering,0.671863706832991,1.59798435282428,0.702460615089592
+LPA,PanUKBB_CSA_250.2,Type 2 Diabetes (Safety),Plasma Lipoprotein(a) lowering,-0.228551709481677,0.564722540682848,0.712814944805503
+LPA,PanUKBB_CSA_30780,LDL Cholesterol (Positive Control),Plasma Lipoprotein(a) lowering,0.0352140289216244,0.144169695244031,0.822786247785263

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or derived summary data, please cite it as below."
+title: "Multi-Ancestry Drug-Target Mendelian Randomisation of LPA and PCSK9 Inhibition and Population-Stratified Genomic Transferability Across 9,768 Indian Genomes"
+version: "2.0.0"
+date-released: "2027-01-01"
+doi: "10.5281/zenodo.25157960"
+type: software
+authors:
+  - family-names: "Mondal"
+    given-names: "Soumyajit"
+    affiliation: "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India"
+    orcid: "https://orcid.org/0009-0005-4416-0924"
+  - family-names: "Dutta"
+    given-names: "Atanu Kumar"
+    email: "atanu.biochem@aiimskalyani.edu.in"
+    affiliation: "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India"
+    orcid: "https://orcid.org/0000-0002-8413-3454"
+license: MIT
+keywords:
+  - Mendelian Randomisation
+  - Drug-Target MR
+  - LPA
+  - PCSK9
+  - coloc.susie
+  - GenomeIndia
+  - South Asian
+  - Wahlund effect
+repository-code: "https://github.com/atanubiochem-stack/lpa-pcsk9-multiancestry-mr-genomeindia"

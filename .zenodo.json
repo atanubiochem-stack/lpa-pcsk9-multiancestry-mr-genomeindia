@@ -1,0 +1,33 @@
+{
+  "title": "Multi-Ancestry Drug-Target Mendelian Randomisation of LPA and PCSK9 Inhibition and Population-Stratified Genomic Transferability Across 9,768 Indian Genomes",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "publication_date": "2027-01-01",
+  "description": "Reproducible R and Python pipeline (v2.0.0, updated post-Deep Review), preprocessed GRCh38 cis-window summary statistics, and derived summary tables/figures for European (Arm 1A) and South Asian (Arm 1B; incl. GLGC 2021 SAS LDL-C no-UKB, GIGASTROKE SAS AIS/LAS, and T2DGGI/DIAMANTE SAS T2D summary outputs) LPA and PCSK9 drug-target Mendelian randomisation, coloc.susie multi-signal colocalisation, cisMR-cML-DP sensitivity, LPA KIV-2 repeat callability QC, Kim et al. (2026) British South Asian knockout benchmarking, and GenomeIndia (N = 9,768 WGS; 83 subpopulations) Wahlund pLoF homozygosity audit (Arms 2A & 2B). Note: raw DIAGRAM T2DGGI/DIAMANTE archives are excluded per consortium terms; download locally to re-run scripts/extensions/extract_t2dggi_diamante.py.",
+  "creators": [
+    {
+      "name": "Mondal, Soumyajit",
+      "affiliation": "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India",
+      "orcid": "0009-0005-4416-0924"
+    },
+    {
+      "name": "Dutta, Atanu Kumar",
+      "affiliation": "Department of Biochemistry, All India Institute of Medical Sciences (AIIMS) Kalyani, West Bengal, India",
+      "orcid": "0000-0002-8413-3454"
+    }
+  ],
+  "keywords": [
+    "Mendelian Randomisation",
+    "Drug-target MR",
+    "Lipoprotein(a)",
+    "PCSK9",
+    "Colocalisation",
+    "coloc.susie",
+    "cisMR-cML-DP",
+    "GenomeIndia",
+    "South Asian genetics",
+    "Wahlund effect"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
